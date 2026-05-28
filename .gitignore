@@ -1,0 +1,29 @@
+# Dependency Directories
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Local Database
+mongodb_data/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+client/.env
+server/.env
+
+# Production Builds
+dist/
+build/
+client/dist/
+
+# Editor & System Files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
